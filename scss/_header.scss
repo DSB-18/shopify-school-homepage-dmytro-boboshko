@@ -1,0 +1,41 @@
+.header {
+  display: flex;
+  align-items: center;
+  height: 84px;
+  padding: 0 $container-padding;
+  background: $color-white;
+
+  &__logo {
+    width: 100px;
+
+    img {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+  }
+
+  &__nav-wrapper {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+  }
+
+  &__nav {
+    display: flex;
+    gap: 32px;
+  }
+
+  &__link {
+    text-decoration: none;
+    color: $color-black;
+    font-weight: 600;
+  }
+
+  &__cart {
+    img {
+      width: 24px;
+      height: 24px;
+    }
+  }
+}

@@ -1,0 +1,79 @@
+.collection {
+  margin-bottom: 80px;
+  padding: 80px $container-padding 0;
+  text-align: center;
+
+  &__title {
+    font-size: 32px;
+    font-weight: 400;
+    margin-top: 0;
+    margin-bottom: 48px;
+  }
+
+  &__slider {
+    position: relative;
+    overflow: visible;
+
+    .swiper-wrapper {
+      overflow: visible;
+    }
+
+    .swiper-slide {
+      width: calc($column-width * 3 + $column-gap * 2);
+    }
+
+    .swiper-button-prev,
+    .swiper-button-next {
+      width: 40px;
+      height: 40px;
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      background-repeat: no-repeat;
+      background-position: center;
+      background-size: contain;
+      z-index: 10;
+      cursor: pointer;
+    }
+
+    .swiper-button-prev {
+      left: -20px;
+      background-image: url('/assets/icons/arrow-left.png');
+    }
+
+    .swiper-button-next {
+      right: -20px;
+      background-image: url('/assets/icons/arrow-right.png');
+    }
+
+    .swiper-button-disabled {
+      display: none;
+    }
+  }
+
+  .swiper-button-next::after,
+  .swiper-button-prev::after {
+    content: none !important;
+  }
+
+  &__item {
+    text-align: left;
+
+    img {
+      width: 100%;
+      border-radius: 8px;
+    }
+
+    & > p {
+      margin: 8px 0;
+    }
+
+    &__name {
+      font-weight: 600;
+    }
+
+    &__price {
+      color: $color-dark-gray;
+    }
+  }
+}

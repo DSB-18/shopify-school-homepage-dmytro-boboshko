@@ -1,0 +1,69 @@
+.hero {
+  height: 750px;
+
+  .swiper-slide {
+    background-size: cover;
+    background-position: center;
+    position: relative;
+  }
+
+  &__content {
+    position: absolute;
+    top: 227px;
+    left: $container-padding;
+    width: 648px;
+    height: 296px;
+    color: $color-white;
+
+    .hero__title {
+      @include h1-desktop;
+      text-transform: uppercase;
+      font-weight: 700;
+      margin-bottom: 24px;
+
+      @media (max-width: 768px) {
+        @include h1-mobile;
+      }
+    }
+
+    .hero__subtitle {
+      @include body-text-large;
+      font-weight: 400;
+      margin-bottom: 32px;
+    }
+
+    .hero__button {
+      @include button($color-white, $color-black);
+      width: 220px;
+      height: 56px;
+      padding: 0;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+  }
+
+  .swiper-pagination {
+    position: absolute;
+    bottom: 24px;
+    left: 0;
+    right: 0;
+    text-align: center;
+    --swiper-pagination-bottom: 24px;
+
+    .swiper-pagination-bullet {
+      width: 20px;
+      height: 6px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.5);
+      opacity: 1;
+      margin: 0 4px;
+      transition: background 0.3s;
+    }
+
+    .swiper-pagination-bullet-active {
+      background: #ffffff;
+    }
+    
+  }
+}

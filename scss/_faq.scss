@@ -1,0 +1,64 @@
+.faq {
+  padding: 80px $container-padding 0;
+  text-align: center;
+  background-color: #f5f5f5;
+  padding-bottom: 80px;
+
+  &__title {
+    font-weight: 400;
+    margin-top: 0;
+    margin-bottom: 16px;
+  }
+
+  &__subtitle {
+    font-size: 16px;
+    line-height: 24px;
+    margin-bottom: 48px;
+  }
+
+  &__item {
+    max-width: 872px;
+    margin: 0 auto 8px;
+    background: $color-white;
+    border-radius: 8px;
+    padding: 24px;
+    position: relative;
+
+    summary {
+      @include body-text-large;
+      font-weight: 400;
+      cursor: pointer;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding-right: 0;
+      position: relative;
+      z-index: 1;
+    }
+
+    summary::after {
+      content: "";
+      position: absolute;
+      right: 5px;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 14px;
+      height: 14px;
+      background-image: url('/assets/icons/plus-circle.png');
+      background-size: contain;
+      background-repeat: no-repeat;
+      transition: background-image 0.3s ease;
+      pointer-events: none;
+    }
+
+    &[open] summary::after {
+      background-image: url('/assets/icons/minus-circle.png');
+    }
+
+    p {
+      color: grey;
+      margin-top: 16px;
+      text-align: left;
+    }
+  }
+}

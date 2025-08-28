@@ -1,0 +1,16 @@
+@import "variables";
+@import "grid";
+@import "mixins";
+@import "header";
+@import "hero";
+@import "collection";
+@import "faq";
+@import "spotlight";
+@import "form";
+@import "footer";
+@import "popup";
+
+body {
+  font-family: $font-main;
+  margin: 0;
+}

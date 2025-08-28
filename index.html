@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Shopify School Homepage</title>
+    <link rel="stylesheet" href="css/styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
+    />
+  </head>
+  <body>
+    <header class="header">
+      <a href="/" class="header__logo" aria-label="Go to homepage">
+        <img src="assets/icons/logo.png" alt="Company logo" />
+      </a>
+
+      <div class="header__nav-wrapper">
+        <nav class="header__nav" aria-label="Main site navigation">
+          <a href="#" class="header__link">New & Featured</a>
+          <a href="#" class="header__link">Men</a>
+          <a href="#" class="header__link">Women</a>
+          <a href="#" class="header__link">Kids</a>
+        </nav>
+      </div>
+
+      <a href="#cart" class="header__cart" aria-label="Shopping cart">
+        <img src="assets/icons/cart.png" alt="Shopping cart icon" />
+      </a>
+    </header>
+
+    <section class="hero swiper">
+      <div class="swiper-wrapper">
+        <div
+          class="hero__slide swiper-slide"
+          style="background-image: url('assets/images/slide-1.png')"
+        >
+          <div class="hero__content">
+            <p class="hero__title">
+              More than just shoes — it’s a part of your story.
+            </p>
+            <p class="hero__subtitle">
+              Original sneakers from Nike and other top brands that make every
+              step<br />
+              feel special.
+            </p>
+            <a href="#" class="hero__button">Shop the Collection</a>
+          </div>
+        </div>
+        <div
+          class="hero__slide swiper-slide"
+          style="background-image: url('assets/images/slide-2.png')"
+        >
+          <div class="hero__content">
+            <h1 class="hero__title">
+              MORE THAN JUST SHOES<br />IT'S A PART OF YOUR<br />STORY.
+            </h1>
+            <p class="hero__subtitle">
+              Original sneakers from Nike and other top brands that make every
+              step feel special.
+            </p>
+            <a href="#" class="hero__button">Shop the Collection</a>
+          </div>
+        </div>
+        <div
+          class="hero__slide swiper-slide"
+          style="background-image: url('assets/images/slide-3.png')"
+        >
+          <div class="hero__content">
+            <h1 class="hero__title">
+              MORE THAN JUST SHOES<br />IT'S A PART OF YOUR<br />STORY.
+            </h1>
+            <p class="hero__subtitle">
+              Original sneakers from Nike and other top brands that make every
+              step feel special.
+            </p>
+            <a href="#" class="hero__button">Shop the Collection</a>
+          </div>
+        </div>
+      </div>
+      <div class="swiper-pagination"></div>
+    </section>
+
+    <section class="collection">
+      <h2 class="collection__title">Featured Collection</h2>
+      <div class="swiper collection__slider">
+        <div class="swiper-wrapper">
+          <div class="collection__item swiper-slide">
+            <img
+              src="assets/images/image-16.png"
+              alt="Nike Streakfly 2"
+              class="collection__image"
+            />
+            <p class="collection__name">Nike Streakfly 2</p>
+            <p class="collection__price">$300.00</p>
+          </div>
+          <div class="collection__item swiper-slide">
+            <img
+              src="assets/images/image-17.png"
+              alt="Nike Pegasus Premium"
+              class="collection__image"
+            />
+            <p class="collection__name">Nike Pegasus Premium</p>
+            <p class="collection__price">$350.00</p>
+          </div>
+          <div class="collection__item swiper-slide">
+            <img
+              src="assets/images/image-18.png"
+              alt="Nike Pegasus 41"
+              class="collection__image"
+            />
+            <p class="collection__name">Nike Pegasus 41</p>
+            <p class="collection__price">$280.00</p>
+          </div>
+          <div class="collection__item swiper-slide">
+            <img
+              src="assets/images/image-19.png"
+              alt="Nike Revolution 7"
+              class="collection__image"
+            />
+            <p class="collection__name">Nike Revolution 7</p>
+            <p class="collection__price">$440.00</p>
+          </div>
+          <div class="collection__item swiper-slide">
+            <img
+              src="assets/images/image-19.png"
+              alt="Nike Revolution 7"
+              class="collection__image"
+            />
+            <p class="collection__name">Nike Revolution 7</p>
+            <p class="collection__price">$440.00</p>
+          </div>
+        </div>
+
+        <div class="swiper-button-prev"></div>
+        <div class="swiper-button-next"></div>
+      </div>
+    </section>
+
+    <section class="faq">
+      <div class="container">
+        <div class="faq__header">
+          <h2 class="faq__title">Frequently asked questions</h2>
+          <p class="faq__subtitle">
+            Answers to our most frequently asked questions are just one click
+            away.
+          </p>
+        </div>
+
+        <div class="faq__accordion">
+          <details class="faq__item">
+            <summary class="faq__question">
+              What are Nike's delivery options?
+            </summary>
+            <p class="faq__answer">
+              Nike offers standard and express delivery options.
+            </p>
+          </details>
+          <details class="faq__item">
+            <summary class="faq__question">
+              What is Nike's returns policy?
+            </summary>
+            <p class="faq__answer">
+              When you shop Nike online, either in the Nike App or on Nike.com,
+              you can return items that are unworn and unwashed and still have
+              their product tags attached within 30 days of purchase (some
+              exceptions apply). That includes custom Nike By You sneakers.
+            </p>
+          </details>
+          <details class="faq__item">
+            <summary class="faq__question">Where is my Nike order?</summary>
+            <p class="faq__answer">
+              You can track your order status in the Nike App or on Nike.com by
+              logging into your account and visiting the "Order History"
+              section.
+            </p>
+          </details>
+          <details class="faq__item">
+            <summary class="faq__question">
+              How do I find the right size and fit?
+            </summary>
+            <p class="faq__answer">
+              You can find the right size and fit by checking the size chart
+              available on each product page. Additionally, customer reviews
+              often include information about sizing and fit.
+            </p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="form">
+      <div class="container">
+        <div class="col-8 col-offset-2">
+          <h2 class="form__title">Need Help?</h2>
+          <form
+            class="form__body"
+            onsubmit="event.preventDefault(); alert('Thank you!'); this.reset();"
+          >
+            <div class="form__field col-6">
+              <label for="name" class="form__label">Name</label>
+              <input
+                type="text"
+                id="name"
+                name="name"
+                placeholder="Enter Name"
+                class="form__input"
+                required
+              />
+            </div>
+
+            <div class="form__field col-6">
+              <label for="number" class="form__label">Number</label>
+              <input
+                type="tel"
+                id="number"
+                name="number"
+                placeholder="Enter Number"
+                class="form__input"
+                required
+              />
+            </div>
+
+            <div class="form__field col-12">
+              <label for="email" class="form__label">Email</label>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                placeholder="Enter Email"
+                class="form__input"
+                required
+              />
+            </div>
+
+            <div class="form__field col-12">
+              <label for="message" class="form__label">Message</label>
+              <textarea
+                id="message"
+                name="message"
+                placeholder="Enter Message"
+                class="form__textarea"
+              ></textarea>
+            </div>
+
+            <button type="submit" class="form__submit">Submit</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="container row footer__columns">
+        <div class="footer__col col-2">
+          <h3 class="footer__heading">Resources</h3>
+          <a href="#" class="footer__link">Find a Store</a>
+          <a href="#" class="footer__link">Nike Journal</a>
+          <a href="#" class="footer__link">Become a member</a>
+          <a href="#" class="footer__link">Feedback</a>
+          <a href="#" class="footer__link">Promo Codes</a>
+        </div>
+        <div class="footer__col col-2 col-offset-1">
+          <h3 class="footer__heading">Help</h3>
+          <a href="#" class="footer__link">Get Help</a>
+          <a href="#" class="footer__link">Order Status</a>
+          <a href="#" class="footer__link">Shipping and Delivery</a>
+          <a href="#" class="footer__link">Returns</a>
+          <a href="#" class="footer__link">Payment Options</a>
+        </div>
+        <div class="footer__col col-2 col-offset-1">
+          <h3 class="footer__heading">Company</h3>
+          <a href="#" class="footer__link">About Nike</a>
+          <a href="#" class="footer__link">News</a>
+          <a href="#" class="footer__link">Careers</a>
+          <a href="#" class="footer__link">Investors</a>
+          <a href="#" class="footer__link">Sustainability</a>
+        </div>
+        <div class="footer__col col-2 col-offset-1">
+          <h3 class="footer__heading">Menu</h3>
+          <a href="#" class="footer__link">New & Featured</a>
+          <a href="#" class="footer__link">Men</a>
+          <a href="#" class="footer__link">Women</a>
+          <a href="#" class="footer__link">Kids</a>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <a href="#">© 2025 Stellar Soft</a>
+        <a href="#">Terms of Use</a>
+        <a href="#">Privacy and Cookie Policy</a>
+        <a href="#">Privacy & Cookie Setting</a>
+      </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>
