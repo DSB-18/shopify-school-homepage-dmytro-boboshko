@@ -1,22 +1,33 @@
 # Shopify School Homepage
 
-## How to run
+Static homepage layout built from Figma design.
 
-1. Clone repo
-2. Run `npm install -g sass`
-3. Run `sass scss/styles.scss css/styles.css --watch`
-4. Open `index.html` in browser
+## 🚀 How to Run
 
-## Tech stack
+1. Clone the repository - `git clone https://github.com/DSB-18/shopify-school-homepage-dmytro-boboshko`
+2. Run `npm install`
+3. In one terminal, run: `npm run scss` — starts SCSS compiler
+4. In another terminal, run: `npm run start` — launches local server and opens in browser
 
-- HTML5 (semantic + BEM)
-- SCSS (partials)
-- Vanilla JS
-- Swiper.js
+## 🛠️ Tech Stack
+
+- Semantic HTML5 + BEM
+- SCSS (partials, variables)
+- Vanilla JavaScript
+- Swiper.js (sliders)
 - Google Fonts (Poppins)
 
-## Improvements with more time
+## 📱 Responsive Breakpoints (and currently particularly responsive design)
 
-- Pixel-perfect styling to match Figma
-- Accessibility testing
-- Better image optimization
+- Desktop: 1440px and up
+- Tablet: 768px – 1439px
+- Mobile: below 768px
+
+## 🔧 Improvements (given more time)
+
+- Pixel-perfect layout matching Figma and fix figma bugs 😉
+- Accessibility audit (ARIA roles, keyboard nav)
+- Better image compression
+- Smooth transitions for UI elements
+
+## © 2025 Stellar Soft
