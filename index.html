@@ -4,6 +4,7 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Shopify School Homepage</title>
+    <link rel="icon" type="image/x-icon" href="assets/icons/favicon.png" />
     <link rel="stylesheet" href="css/styles.css" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -196,6 +197,56 @@
       </div>
     </section>
 
+    <section class="spotlight">
+      <div class="container spotlight__grid">
+        <div class="spotlight__thumbs"></div>
+
+        <div class="spotlight__main">
+          <img
+            src="assets/images/image-1.png"
+            alt="Main"
+            class="spotlight__image"
+          />
+          <img
+            src="assets/icons/badge.png"
+            alt="Highly Rated"
+            class="spotlight__badge"
+          />
+        </div>
+
+        <div class="spotlight__info">
+          <h3 class="spotlight__name">Nike Air Max Plus</h3>
+          <p class="spotlight__price">$280.00</p>
+
+          <div class="spotlight__colors">
+            <button class="spotlight__color" data-color="white"></button>
+            <button class="spotlight__color" data-color="black"></button>
+            <button class="spotlight__color" data-color="purple"></button>
+          </div>
+
+          <div class="spotlight__sizes">
+            <p>Select Size</p>
+            <div class="spotlight__grid">
+              <button>UK 5.5</button>
+              <button>UK 6 (EU 39)</button>
+              <button>UK 6 (EU 40)</button>
+              <button>UK 6.5</button>
+              <button>UK 7</button>
+              <button>UK 7.5</button>
+            </div>
+          </div>
+
+          <button class="spotlight__add">Add To Bag</button>
+
+          <p class="spotlight__desc">
+            Let your attitude have the edge in your Nike Air Max Plus, a Tuned
+            Air experience that offers premium stability and unbelievable
+            cushioning.
+          </p>
+        </div>
+      </div>
+    </section>
+
     <section class="form">
       <div class="container">
         <div class="col-8 col-offset-2">
@@ -297,6 +348,36 @@
         <a href="#">Privacy & Cookie Setting</a>
       </div>
     </footer>
+
+    <div class="popup" id="popup" style="display: none">
+      <div class="container popup__wrapper">
+        <div class="popup__content">
+          <button class="popup__close" aria-label="Close">
+            <img src="assets/icons/x.png" alt="Close" />
+          </button>
+
+          <div class="popup__left">
+            <h3 class="popup__title">Here’s $10 Off Your First Order!</h3>
+            <p class="popup__text">
+              Join our newsletter and get a $10 discount code sent straight to
+              your inbox. New customers only.
+            </p>
+            <label for="email" class="form__label">Email</label>
+            <input
+              id="email"
+              type="email"
+              placeholder="Enter Email"
+              class="popup__input"
+            />
+            <button class="popup__submit">Send</button>
+          </div>
+
+          <div class="popup__right">
+            <img src="assets/images/nike-just-do-it.png" alt="Popup" />
+          </div>
+        </div>
+      </div>
+    </div>
 
     <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
     <script src="js/main.js"></script>

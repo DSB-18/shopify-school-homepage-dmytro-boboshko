@@ -1,0 +1,87 @@
+.popup {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.5);
+  z-index: 1000;
+  @include flex-center;
+
+  &__wrapper {
+    display: grid;
+    grid-template-columns: repeat(12, 1fr);
+    width: 100%;
+    padding: 0 $container-padding;
+  }
+
+  &__content {
+    grid-column: 3 / span 8; 
+    display: flex;
+    width: 872px;
+    height: 536px;
+    background: #fff;
+    border-radius: 16px;
+    overflow: hidden;
+    position: relative;
+  }
+
+  &__close {
+    position: absolute;
+    top: 16px;
+    right: 16px;
+    background: none;
+    border: none;
+    cursor: pointer;
+  }
+
+  &__left {
+    width: 519px;
+    padding: 60px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
+    .popup__title {
+      @include h1-desktop;
+      text-transform: uppercase;
+      font-weight: 700;
+      margin-bottom: 16px;
+      padding-top: 0;
+    }
+
+    .popup__text {
+      font-size: 16px;
+      margin-bottom: 48px;
+    }
+
+    .form__label {
+      margin-bottom: 8px;
+    }
+
+    .popup__input {
+      padding: 16px;
+      border: 1px solid #ddd;
+      border-radius: 8px;
+      margin-bottom: 16px;
+      font-size: 16px;
+    }
+
+    .popup__submit {
+      @include button();
+      height: 48px;
+      font-size: 16px;
+      background: $color-black;
+      color: #fff;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      margin-bottom: 60px;
+    }
+  }
+
+  &__right img {
+      width: 352px;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+  }
+}

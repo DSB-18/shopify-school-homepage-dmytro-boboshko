@@ -1,0 +1,125 @@
+.spotlight {
+  padding: 80px $container-padding 0;
+
+  &__grid {
+    display: grid;
+    grid-template-columns: repeat(12, 1fr);
+    gap: $column-gap;
+  }
+
+  &__thumbs {
+    grid-column: span 1;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+
+    button {
+      width: 88px;
+      height: 88px;
+      border-radius: 8px;
+      background-size: cover;
+      background-position: center;
+      border: none;
+      cursor: pointer;
+      padding: 0;
+    }
+  }
+
+  &__main {
+    grid-column: span 5;
+    position: relative;
+
+    .spotlight__image {
+      width: 536px;
+      height: 536px;
+      border-radius: 8px;
+      margin-bottom: 80px;
+      object-fit: cover;
+    }
+
+    .spotlight__badge {
+      position: absolute;
+      top: 16px;
+      left: 16px;
+      width: 128px;
+      height: 36px;
+    }
+  }
+
+  &__info {
+    grid-column: span 6;
+    max-width: 612px;
+    height: 528px;
+
+    .spotlight__name {
+      @include h2-desktop;
+      font-weight: 400;
+      margin-top: 0;
+      margin-bottom: 12px;
+    }
+
+    .spotlight__price {
+      @include body-text-large;
+      margin-bottom: 32px;
+    }
+
+    .spotlight__colors {
+      display: flex;
+      gap: 24px;
+      margin-bottom: 32px;
+
+      .spotlight__color {
+        width: 88px;
+        height: 88px;
+        border-radius: 8px;
+        background-size: cover;
+        background-position: center;
+        border: 1px solid transparent;
+        cursor: pointer;
+        padding: 0;
+
+        &.active {
+          border: 1px solid $color-black;
+        }
+      }
+    }
+
+    .spotlight__sizes {
+      margin-bottom: 32px;
+
+      p {
+        margin-bottom: 12px;
+      }
+
+      .spotlight__grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 16px;
+
+        button {
+          padding: 12px;
+          border: 1px solid $color-light-gray;
+          border-radius: 8px;
+          background: transparent;
+          cursor: pointer;
+
+          &.active {
+            border: 1px solid $color-black;
+          }
+        }
+      }
+    }
+
+    .spotlight__add {
+      @include button();
+      width: 100%;
+      max-width: 612px;
+      height: 56px;
+      margin-bottom: 32px;
+    }
+
+    .spotlight__desc {
+      line-height: 1.6;
+    }
+  }
+}
